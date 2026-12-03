@@ -1,5 +1,7 @@
 # XTong Intelligent — Open-Source PCBA Manufacturing & DFT Resources
 
+> **Engineers Building for Engineers.**
+
 Practical, open-source engineering checklists, BOM conversion templates, and test-fixture guides maintained by the engineering team at **XTong Intelligent** (`Guangzhou Xiantong Intelligent Technology Co., Ltd`) in Guangzhou, China.
 
 We built these repositories for hardware engineers, embedded teams, and open-source hardware creators graduating from 1–5 piece lab prototypes into repeatable **10–1,000+ unit** pilot and small-series production.
